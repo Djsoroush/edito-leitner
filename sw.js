@@ -1,6 +1,6 @@
 // Édito Leitner — offline cache. Bump VERSION when the files change.
-const VERSION = 'edito-v11';
-const CORE = ['./', 'index.html', 'vocab.json', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+const VERSION = 'edito-v12';
+const CORE = ['./', 'index.html', 'vocab.json', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'sync-config.js'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
