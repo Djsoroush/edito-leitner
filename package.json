@@ -1,0 +1,10 @@
+{
+  "name": "edito-leitner",
+  "private": true,
+  "description": "Tests for Édito Leitner. The app itself needs no build step and no packages.",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "pictures": "node tools/pictures.js"
+  },
+  "devDependencies": { "playwright": "^1.56.0" }
+}
